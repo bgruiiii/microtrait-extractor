@@ -1,0 +1,16 @@
+# Only source, documentation, and synthetic tests belong in this repo.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/microtrait/
+!/tests/
+/microtrait/*
+/tests/*
+!/microtrait/*.py
+!/microtrait/prompt.md
+!/tests/test_*.py
+.env*
+__pycache__/
+*.pyc
